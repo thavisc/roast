@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Roast Machine</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1 class="title">The <span class="highlight">Roast</span> Machine</h1>
+            <p class="subtitle">AI-powered jokes about our favorite targets.</p>
+        </header>
+
+        <section class="api-setup">
+            <div class="input-group">
+                <label for="apiKey">OpenAI API Key</label>
+                <input type="password" id="apiKey" placeholder="sk-..." autocomplete="off">
+                <p class="api-help">Your key is only saved locally in your browser.</p>
+            </div>
+        </section>
+
+        <section class="generator">
+            <div class="button-group">
+                <button id="btnRyan" class="generate-btn ryan-btn">
+                    <span class="btn-text">Roast Ryan</span>
+                    <div class="loader hidden"></div>
+                </button>
+                <button id="btnMichael" class="generate-btn michael-btn">
+                    <span class="btn-text">Roast Michael</span>
+                    <div class="loader hidden"></div>
+                </button>
+                <button id="btnAndy" class="generate-btn andy-btn">
+                    <span class="btn-text">Roast Andy</span>
+                    <div class="loader hidden"></div>
+                </button>
+            </div>
+
+            <div class="joke-display" id="jokeDisplay">
+                <div class="placeholder-text">Press a button to mercilessly mock them...</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
