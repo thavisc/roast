@@ -2,6 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const btnRyan = document.getElementById('btnRyan');
     const btnMichael = document.getElementById('btnMichael');
     const btnAndy = document.getElementById('btnAndy');
+    const btnLogan = document.getElementById('btnLogan');
     const apiKeyInput = document.getElementById('apiKey');
     const jokeDisplay = document.getElementById('jokeDisplay');
 
@@ -39,6 +40,15 @@ document.addEventListener('DOMContentLoaded', () => {
             "he is terrible at maths",
             "he is terrible at speaking Chinese",
             "he looks like a pedophile when wearing a hat"
+        ],
+        Logan: [
+            "he says the n word a lot",
+            "he has a xiaomi phone",
+            "he has ring worms",
+            "he likes a girl called Iris Chen",
+            "he's fiending for another girl called Kiki",
+            "he got rizzed up by a trans guy in Korea",
+            "he won a 'submissive' tournament (classic Logan win)"
         ]
     };
 
@@ -76,6 +86,7 @@ document.addEventListener('DOMContentLoaded', () => {
     btnRyan.addEventListener('click', () => handleRoastClick('Ryan', btnRyan));
     btnMichael.addEventListener('click', () => handleRoastClick('Michael', btnMichael));
     btnAndy.addEventListener('click', () => handleRoastClick('Andy', btnAndy));
+    btnLogan.addEventListener('click', () => handleRoastClick('Logan', btnLogan));
 
     async function fetchJoke(apiKey, targetName) {
         const traits = targets[targetName];
@@ -147,6 +158,7 @@ Make it creative, unhinged, and very funny. No pleasantries, no intro, just give
             btnRyan.disabled = true;
             btnMichael.disabled = true;
             btnAndy.disabled = true;
+            btnLogan.disabled = true;
             btnText.classList.add('hidden');
             btnLoader.classList.remove('hidden');
             jokeDisplay.innerHTML = `<div class="placeholder-text" style="animation: pulse 1.5s infinite ease-in-out;">Consulting the roast database...</div>`;
@@ -154,6 +166,7 @@ Make it creative, unhinged, and very funny. No pleasantries, no intro, just give
             btnRyan.disabled = false;
             btnMichael.disabled = false;
             btnAndy.disabled = false;
+            btnLogan.disabled = false;
             btnText.classList.remove('hidden');
             btnLoader.classList.add('hidden');
         }

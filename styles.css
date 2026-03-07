@@ -272,6 +272,17 @@ input:focus {
     box-shadow: 0 10px 25px rgba(239, 68, 68, 0.5);
 }
 
+/* Logan Button Styles */
+.logan-btn {
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    box-shadow: 0 4px 15px rgba(79, 70, 229, 0.3);
+}
+
+.logan-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(147, 51, 234, 0.5);
+}
+
 /* Circular Loader */
 .loader {
     width: 24px;
